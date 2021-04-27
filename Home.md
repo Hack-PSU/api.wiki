@@ -1,1 +1,1 @@
-Welcome to the api wiki!
+Sup y'all, I'm gonna dump some documentation in here. Hope this helps. If you have any questions just ask.
